@@ -11,9 +11,9 @@ The very first diagram!! (2016-1-25)
 # Things to do (2016-1-25)
 1. Deal with special cases:  
 
-   a). Left and right sites have the same y-pos.  
+   a). Left and right sites have the same y-pos.  (done)
 
-   b). Site event is at the tangent position of circle event.  
+   b). Site event is at the tangent position of circle event. (done) 
 
    c). Co-circle points  
 
