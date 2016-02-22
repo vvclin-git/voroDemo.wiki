@@ -7,7 +7,7 @@
 
    c). Co-circle points  
 
-2. Store voronoi cell  
+2. Store voronoi cell  (done)
 
 
 # Things to do (2016-1-13)
