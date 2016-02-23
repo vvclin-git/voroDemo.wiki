@@ -16,7 +16,7 @@
 
    b). Site event is at the tangent position of circle event. (done) 
 
-   c). Co-circle points  
+   c). Co-circle points  (done in NEWS position)
 
 2. Store voronoi cell  (done)
 
