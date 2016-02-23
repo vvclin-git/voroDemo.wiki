@@ -3,13 +3,11 @@
 
    a). Horizontal Sites
 
-   b). Co-circle points 
+   b). Co-circle points (8 point case)  
 
-   c). Documents & Comments
+2. Documents & Comments
 
-   d). Boundary cells
-
-2. Store voronoi cell  (done)
+3. Boundary cells
 
 # Things to do (2016-1-25)
 1. Deal with special cases:  
