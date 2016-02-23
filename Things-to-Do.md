@@ -1,3 +1,16 @@
+# Things to do (2016-2-23)
+1. Deal with special cases:  
+
+   a). Horizontal Sites
+
+   b). Co-circle points 
+
+   c). Documents & Comments
+
+   d). Boundary cells
+
+2. Store voronoi cell  (done)
+
 # Things to do (2016-1-25)
 1. Deal with special cases:  
 
